@@ -24,7 +24,10 @@ cd 4425126-testing-python
 * Activer l'environnement virtuel :
     * Windows : `venv\Scripts\activate.bat`
     * Unix/MacOS : `source venv/bin/activate`
+<<<<<<< HEAD
 
+=======
+>>>>>>> pytest-test
     
 ### 3. Installer les dépendances du projet
 ```
